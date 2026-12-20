@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export function Header({ right }: { right?: React.ReactNode }) {
   return (
-    <header className="bg-navy text-white">
+    <header className="border-b-4 border-gold bg-purple text-white">
       <div className="mx-auto flex max-w-5xl items-center justify-between px-5 py-4">
         <Link href="/" className="text-lg font-semibold tracking-tight">BHOC AI Studio</Link>
         {right}
@@ -28,9 +28,9 @@ export function Field({ label, name, type = "text", autoComplete, required = tru
 }
 
 export function Notice({ kind, children }: { kind: "error" | "info"; children: React.ReactNode }) {
-  const style = kind === "error" ? "border-red-300 bg-red-50 text-red-900" : "border-blue/30 bg-blue/5 text-navy";
+  const style = kind === "error" ? "border-red-300 bg-red-50 text-red-900" : "border-gold/50 bg-gold/10 text-purple";
   return <p role={kind === "error" ? "alert" : "status"} className={`rounded-lg border px-4 py-3 text-sm ${style}`}>{children}</p>;
 }
 
 export const buttonClass =
-  "inline-flex items-center justify-center rounded-lg bg-blue px-5 py-2.5 font-medium text-white hover:bg-blue-dark";
+  "inline-flex items-center justify-center rounded-lg bg-gold px-5 py-2.5 font-medium text-purple hover:bg-gold-dark";

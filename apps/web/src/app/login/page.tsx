@@ -10,14 +10,14 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
     <>
       <Header />
       <main className="mx-auto max-w-md px-5 py-12">
-        <h1 className="text-2xl font-semibold text-navy">Sign in</h1>
+        <h1 className="text-2xl font-semibold text-purple">Sign in</h1>
         <form action={signIn} className="mt-6 space-y-4 rounded-xl border border-line bg-white p-6">
           {message && <Notice kind="error">{message}</Notice>}
           <Field label="Email" name="email" type="email" autoComplete="email" />
           <Field label="Password" name="password" type="password" autoComplete="current-password" />
           <button type="submit" className={`${buttonClass} w-full`}>Sign in</button>
         </form>
-        <p className="mt-4 text-sm">New here? <Link href="/register" className="font-medium text-blue underline">Create an account</Link></p>
+        <p className="mt-4 text-sm">New here? <Link href="/register" className="font-medium text-link underline">Create an account</Link></p>
       </main>
     </>
   );

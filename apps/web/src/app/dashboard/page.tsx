@@ -25,10 +25,10 @@ export default async function Dashboard() {
         </form>
       } />
       <main className="mx-auto max-w-5xl space-y-8 px-5 py-10">
-        <h1 className="text-2xl font-semibold text-navy">Welcome, {name}</h1>
+        <h1 className="text-2xl font-semibold text-purple">Welcome, {name}</h1>
 
         <section aria-labelledby="account" className="rounded-xl border border-line bg-white p-6">
-          <h2 id="account" className="text-lg font-semibold text-navy">Account</h2>
+          <h2 id="account" className="text-lg font-semibold text-purple">Account</h2>
           <dl className="mt-3 grid gap-2 text-sm sm:grid-cols-[10rem_1fr]">
             <dt className="text-charcoal/70">Email</dt><dd>{user.email}</dd>
             <dt className="text-charcoal/70">Member since</dt>
@@ -38,7 +38,7 @@ export default async function Dashboard() {
         </section>
 
         <section aria-labelledby="projects" className="rounded-xl border border-line bg-white p-6">
-          <h2 id="projects" className="text-lg font-semibold text-navy">Projects</h2>
+          <h2 id="projects" className="text-lg font-semibold text-purple">Projects</h2>
           {projectsError ? (
             <div className="mt-3"><Notice kind="error">We could not load your projects. Please refresh the page.</Notice></div>
           ) : projects && projects.length > 0 ? (
