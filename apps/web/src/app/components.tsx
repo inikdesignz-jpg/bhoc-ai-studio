@@ -2,9 +2,11 @@ import Link from "next/link";
 
 export function Header({ right }: { right?: React.ReactNode }) {
   return (
-    <header className="border-b-4 border-gold bg-purple text-white">
-      <div className="mx-auto flex max-w-5xl items-center justify-between px-5 py-4">
-        <Link href="/" className="text-lg font-semibold tracking-tight">BHOC AI Studio</Link>
+    <header className="border-b-4 border-gold bg-black text-white">
+      <div className="mx-auto flex max-w-5xl items-center justify-between px-5 py-2">
+        <Link href="/" aria-label="INIK AI Studio home">
+          <img src="/logo-header.png" alt="INIK AI Studio" width={420} height={170} className="h-12 w-auto" />
+        </Link>
         {right}
       </div>
     </header>
