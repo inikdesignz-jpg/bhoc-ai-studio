@@ -10,7 +10,7 @@ export default async function RegisterPage({ searchParams }: { searchParams: Pro
     <>
       <Header />
       <main className="mx-auto max-w-md px-5 py-12">
-        <h1 className="text-2xl font-semibold text-purple">Create your account</h1>
+        <h1 className="text-2xl font-semibold text-ink">Create your account</h1>
         {sent ? (
           <div className="mt-6 space-y-3">
             <Notice kind="info">Check your email for a confirmation link. After you confirm, you can sign in.</Notice>
@@ -18,7 +18,7 @@ export default async function RegisterPage({ searchParams }: { searchParams: Pro
           </div>
         ) : (
           <>
-            <form action={signUp} className="mt-6 space-y-4 rounded-xl border border-line bg-white p-6">
+            <form action={signUp} className="mt-6 space-y-4 rounded-xl border border-line bg-card p-6">
               {message && <Notice kind="error">{message}</Notice>}
               <Field label="Name or ministry (optional)" name="name" autoComplete="name" required={false} />
               <Field label="Email" name="email" type="email" autoComplete="email" />

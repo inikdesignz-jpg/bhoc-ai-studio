@@ -2,15 +2,17 @@
 
 @theme {
   --color-purple: #2e1065;
-  --color-charcoal: #231f2e;
-  --color-mist: #f7f4fb;
-  --color-line: #e2d9f0;
+  --color-page: #000000;
+  --color-card: #14101f;
+  --color-line: #2e2447;
+  --color-field: #8a79b8;
+  --color-ink: #f4efff;
+  --color-muted: #b9b0cc;
   --color-gold: #e0b030;
   --color-gold-dark: #c99a1a;
-  --color-gold-ink: #8a6508;
-  --color-link: #5b21b6;
+  --color-link: #c9a7ff;
 }
 
-html { background: var(--color-mist); color: var(--color-charcoal); }
+html { background: var(--color-page); color: var(--color-ink); color-scheme: dark; }
 body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-:focus-visible { outline: 3px solid var(--color-link); outline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--color-gold); outline-offset: 2px; }

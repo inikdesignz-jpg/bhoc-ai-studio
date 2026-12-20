@@ -5,7 +5,7 @@ export function Header({ right }: { right?: React.ReactNode }) {
     <header className="border-b-4 border-gold bg-black text-white">
       <div className="mx-auto flex max-w-5xl items-center justify-between px-5 py-2">
         <Link href="/" aria-label="INIK AI Studio home">
-          <img src="/logo-header.png" alt="INIK AI Studio" width={420} height={170} className="h-12 w-auto" />
+          <img src="/logo-header.png" alt="INIK AI Studio" width={420} height={170} className="h-14 w-auto" />
         </Link>
         {right}
       </div>
@@ -22,15 +22,15 @@ export function Field({ label, name, type = "text", autoComplete, required = tru
       <input
         id={name} name={name} type={type} autoComplete={autoComplete} required={required}
         aria-describedby={hint ? `${name}-hint` : undefined}
-        className="mt-1 w-full rounded-lg border border-line bg-white px-3 py-2.5 text-base"
+        className="mt-1 w-full rounded-lg border border-field bg-card px-3 py-2.5 text-base"
       />
-      {hint && <p id={`${name}-hint`} className="mt-1 text-sm text-charcoal/70">{hint}</p>}
+      {hint && <p id={`${name}-hint`} className="mt-1 text-sm text-muted">{hint}</p>}
     </div>
   );
 }
 
 export function Notice({ kind, children }: { kind: "error" | "info"; children: React.ReactNode }) {
-  const style = kind === "error" ? "border-red-300 bg-red-50 text-red-900" : "border-gold/50 bg-gold/10 text-purple";
+  const style = kind === "error" ? "border-red-400/60 bg-red-950/60 text-red-100" : "border-gold/50 bg-gold/10 text-ink";
   return <p role={kind === "error" ? "alert" : "status"} className={`rounded-lg border px-4 py-3 text-sm ${style}`}>{children}</p>;
 }
 

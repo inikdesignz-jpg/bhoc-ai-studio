@@ -25,20 +25,20 @@ export default async function Dashboard() {
         </form>
       } />
       <main className="mx-auto max-w-5xl space-y-8 px-5 py-10">
-        <h1 className="text-2xl font-semibold text-purple">Welcome, {name}</h1>
+        <h1 className="text-2xl font-semibold text-ink">Welcome, {name}</h1>
 
-        <section aria-labelledby="account" className="rounded-xl border border-line bg-white p-6">
-          <h2 id="account" className="text-lg font-semibold text-purple">Account</h2>
+        <section aria-labelledby="account" className="rounded-xl border border-line bg-card p-6">
+          <h2 id="account" className="text-lg font-semibold text-ink">Account</h2>
           <dl className="mt-3 grid gap-2 text-sm sm:grid-cols-[10rem_1fr]">
-            <dt className="text-charcoal/70">Email</dt><dd>{user.email}</dd>
-            <dt className="text-charcoal/70">Member since</dt>
+            <dt className="text-muted">Email</dt><dd>{user.email}</dd>
+            <dt className="text-muted">Member since</dt>
             <dd>{profile ? new Date(profile.created_at).toLocaleDateString("en-US", { dateStyle: "long" }) : "Account record not found"}</dd>
           </dl>
           {!profile && <div className="mt-3"><Notice kind="error">Your account record is missing. Please contact support.</Notice></div>}
         </section>
 
-        <section aria-labelledby="projects" className="rounded-xl border border-line bg-white p-6">
-          <h2 id="projects" className="text-lg font-semibold text-purple">Projects</h2>
+        <section aria-labelledby="projects" className="rounded-xl border border-line bg-card p-6">
+          <h2 id="projects" className="text-lg font-semibold text-ink">Projects</h2>
           {projectsError ? (
             <div className="mt-3"><Notice kind="error">We could not load your projects. Please refresh the page.</Notice></div>
           ) : projects && projects.length > 0 ? (
@@ -46,7 +46,7 @@ export default async function Dashboard() {
               {projects.map((p) => <li key={p.id} className="py-2">{p.title}</li>)}
             </ul>
           ) : (
-            <p className="mt-3 text-sm text-charcoal/80">No projects yet. Importing videos will arrive in the next phase.</p>
+            <p className="mt-3 text-sm text-muted">No projects yet. Importing videos will arrive in the next phase.</p>
           )}
         </section>
       </main>
